@@ -1,0 +1,9 @@
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+actions_log.jsonl
+tasks.jsonl
+feedback.jsonl
+data/.sessions.tmp
